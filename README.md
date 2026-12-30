@@ -42,7 +42,7 @@ des valeurs dans **Home Assistant** et sur l'écran de la carte.
 
 - **Ne jamais publier** sa clé de compteur, sa clé d'API ni ses identifiants Wi-Fi :
   ils restent dans votre fichier local et votre `secrets.yaml`.
-- Pointez vers une **version publiée** (`@v1.0.0`), pas vers la branche principale
+- Pointez vers une **version publiée** (`@v1.0.1`), pas vers la branche principale
   (`@main`) : une version figée ne change plus, alors que `@main` suit chaque
   modification du dépôt. Pour passer à une nouvelle version, modifiez ce numéro.
 - ESPHome ne revérifie le dépôt qu'une fois par jour : une correction publiée
@@ -50,15 +50,16 @@ des valeurs dans **Home Assistant** et sur l'écran de la carte.
 - Sur cette carte, **GPIO16 est réservé** à la mémoire interne de l'ESP32-PICO-D4 :
   ne pas l'utiliser (par exemple comme reset d'écran), sous peine de plantage au
   démarrage.
-- Testé avec ESPHome **2026.11.0 et 2026.11.1** et le composant wM-Bus d'IoTLabs (révision figée
-  dans le fichier commun).
+- La version 1.0.1 nécessite ESPHome **2026.12 ou plus récent** (compilation testée avec 2026.12.3).
+  Avec ESPHome 2026.11, gardez `@v1.0.0`.
+- Le composant wM-Bus d'IoTLabs est utilisé dans une révision figée dans le fichier commun.
 
 ## Être averti des nouvelles versions
 
 - Sur GitHub, bouton **Watch → Custom → Releases** : un e-mail à chaque nouvelle version
   (correctif pour une nouvelle version d'ESPHome, par exemple).
 - La version installée est visible dans Home Assistant : *Paramètres → Appareils →
-  Compteur d'eau*, rubrique du firmware (`jeromeprog.aquastream-esphome 1.0.0`).
+  Compteur d'eau*, rubrique du firmware (`jeromeprog.aquastream-esphome 1.0.1`).
 - Une carte déjà installée continue de fonctionner après une mise à jour d'ESPHome ;
   un éventuel problème n'apparaît qu'à la compilation suivante.
 
